@@ -95,7 +95,7 @@
 (1) 送信される情報
 ・ユーザーが選択・撮影した画像、または選択したPDF
 ・画像／PDF解析のための指示（「カスタマイズ欄」で入力したテキストを含みます）
-・利用回数（無料枠・チャージ残高）は当方のサーバーで管理しています。解析・残高確認・購入の反映のたびに、アカウント識別子（Google が発行するランダムなID。氏名・メールアドレスは含みません）と端末識別用のID（個人を特定しないランダムな文字列）を当方のAPIに送信し、利用回数をこれらと紐づけて当方のサーバーに保存します。無料枠はアカウントと端末のそれぞれで通算して数えるため、再インストールやアカウントの作り直しでは回復しません。
+・利用回数（無料枠・チャージ残高）は当方のサーバーで管理しています。解析・残高確認・購入の反映のたびに、アカウント識別子（Google が発行するランダムなID。氏名・メールアドレスは含みません）と端末識別用のID（個人を特定しないランダムな文字列）を当方のAPIに送信し、利用回数をこれらと紐づけて当方のサーバーに保存します。
 ・設定の「連携を解除して記録を消す」を実行すると、アカウント識別子に紐づく利用回数と利用・購入の記録を削除します。このとき、チャージ残高の回数だけを端末識別用のIDと紐づけて当方のサーバーに保存し、同じ端末での次回の利用時に新しいアカウント識別子へ移します。この記録には、氏名・メールアドレス・取引IDは含みません。同じ購入を二重に反映しないため、取引の識別番号だけはアカウントと切り離して保存し続けます。
 ・不正な利用を防ぐため、端末の情報を Google と Apple に送り、正規の本アプリからの利用かを確かめます。
 ・チャージ購入時は、購入の情報（取引ID・商品）を当方のサーバーに送り、確認してから残高に反映します。購入とアカウントを対応付けるため、アカウント識別子から作った値（元のIDに戻せない形）を購入の情報に含めます。
@@ -128,12 +128,12 @@
 (7) 個人情報の保護
 本アプリは、画像に含まれる可能性のある個人を特定できる情報（氏名、住所、電話番号等）を抽出しないよう努めています。ただし、画像内に含まれる情報の性質上、完全に防ぐことは保証できません。
 
-(8) プッシュ通知（Google Firebase）
-本アプリは、解析完了時の通知送信のため、Google LLC が提供するFirebaseを利用しています。
+(8) プッシュ通知（Google）
+本アプリは、解析完了時の通知送信のため、Google LLC のサービスを利用しています。
 
 ・収集・保存される情報：デバイスに紐づく識別子、解析完了の記録（日時、利用量の概算等）
 ・利用目的：解析完了の通知送信、利用状況の集計・分析
-・Googleのプライバシー：https://firebase.google.com/support/privacy
+・Googleのプライバシー：https://policies.google.com/privacy
 ・通知をオフにした場合、新規の識別子登録は行いません。
 
 (9) データ引き継ぎ（Sign in with Apple）
@@ -254,7 +254,7 @@ Disabling: If you turn off notifications for PicSche in iOS Settings → Notific
 (1) Information Sent
 ・Images selected or captured by the user, or PDFs selected by the user
 ・Instructions for image/PDF analysis (including text you enter in the "customization" field)
-・Usage (free uses and charge balance) is managed on our server. Each time you analyze, check your balance, or a purchase is applied, the app sends an account identifier (a random ID issued by Google; it does not include your name or email address) and a device identifier (a random string that does not identify you) to our API, and the usage count is stored on our server linked to them. Free uses are counted in total per account and per device, so reinstalling the app or creating a new account does not restore them.
+・Usage (free uses and charge balance) is managed on our server. Each time you analyze, check your balance, or a purchase is applied, the app sends an account identifier (a random ID issued by Google; it does not include your name or email address) and a device identifier (a random string that does not identify you) to our API, and the usage count is stored on our server linked to them.
 ・When you use "Remove the link and delete account records" in Settings, we delete the usage counts and usage and purchase records tied to the account identifier. At that time, we keep only the number of remaining charges on our server, linked to the device identifier, and move it to the new account identifier the next time you use the app on the same device. This record does not include your name, email address, or transaction IDs. To avoid applying the same purchase twice, we keep only the transaction identifier, separated from the account.
 ・To prevent abuse, we send information about your device to Google and Apple to confirm that requests come from the genuine app.
 ・When you purchase a charge, the purchase information (transaction ID and product) is sent to our server, which confirms it before adding it to your balance. To match a purchase to your account, a value derived from your account identifier (which cannot be turned back into the ID) is included in the purchase information.
@@ -287,10 +287,10 @@ When we use Google Cloud (Vertex AI) via our servers, Google Cloud's Service Spe
 (7) Protection of Personal Information
 We strive not to extract personally identifiable information (name, address, phone number, etc.) that may appear in images. We cannot guarantee complete prevention given the nature of image content.
 
-(8) Push Notifications (Google Firebase)
-We use Firebase from Google LLC to send push notifications when analysis is complete.
+(8) Push Notifications (Google)
+We use a service from Google LLC to send push notifications when analysis is complete.
 ・Information stored: device identifier, analysis completion records
-・Google privacy: https://firebase.google.com/support/privacy
+・Google privacy: https://policies.google.com/privacy
 ・If you disable notifications, we do not register new identifiers.
 
 (9) Data Transfer (Sign in with Apple)
